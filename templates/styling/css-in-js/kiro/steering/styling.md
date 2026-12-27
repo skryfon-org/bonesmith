@@ -10,3 +10,4 @@ fileMatchPattern: ["src/**/*.tsx", "src/styles/**"]
 - Variants: transient props (`$variant`, `$size`) so they aren't forwarded to the DOM.
 - Keep semantic elements (`styled.button`, `styled.nav`); use `as` to change the element, not a `div` with a role.
 - Global styles via one `createGlobalStyle` component, rendered once near the root.
+- Keep focus styles visible and colour contrast accessible (WCAG AA).

@@ -10,3 +10,4 @@ fileMatchPattern: ["src/**/*.tsx", "src/**/*.css"]
 - Prefer theme tokens (`bg-primary`, `text-muted-foreground`) over arbitrary values (`bg-[#123456]`).
 - Build class lists conditionally with template literals or a `cn()` helper; never construct class names from string fragments (Tailwind can't see them).
 - Responsive and state variants (`md:`, `hover:`, `focus-visible:`, `dark:`) instead of custom CSS.
+- Keep focus styles visible and colour contrast accessible (WCAG AA).
