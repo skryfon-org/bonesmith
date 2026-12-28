@@ -13,34 +13,34 @@
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0"
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -82,33 +82,33 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4"
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -152,29 +152,29 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
+    "@mui/material": "9.6.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4"
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -218,27 +218,27 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0"
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -282,26 +282,26 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4"
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -345,28 +345,28 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4"
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "tailwindcss": "4.3.3",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -412,35 +412,35 @@ export default defineConfig({
   "dependencies": {
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "tailwind-merge": "3.7.0"
+    "react-router": "7.18.8",
+    "tailwind-merge": "3.7.3"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "prettier": "3.10.3",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -484,36 +484,36 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@reduxjs/toolkit": "2.13.0",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -555,35 +555,35 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@reduxjs/toolkit": "2.13.0",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -627,31 +627,31 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
-    "@reduxjs/toolkit": "2.13.0",
+    "@mui/material": "9.6.0",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -693,31 +693,31 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -759,30 +759,30 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -824,32 +824,32 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "tailwindcss": "4.3.3",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -893,39 +893,39 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
+    "@reduxjs/toolkit": "2.17.0",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4",
-    "tailwind-merge": "3.7.0"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8",
+    "tailwind-merge": "3.7.3"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "prettier": "3.10.3",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -969,35 +969,35 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1039,34 +1039,34 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1110,30 +1110,30 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
+    "@mui/material": "9.6.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1177,28 +1177,28 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1242,27 +1242,27 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1306,29 +1306,29 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "tailwindcss": "4.3.3",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1374,36 +1374,36 @@ export default defineConfig({
   "dependencies": {
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "tailwind-merge": "3.7.0",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "tailwind-merge": "3.7.3",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "prettier": "3.10.3",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1447,34 +1447,34 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "styled-components": "6.6.0"
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1516,9 +1516,9 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -1527,22 +1527,22 @@ export default defineConfig({
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1586,8 +1586,8 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
-    "@tanstack/react-router": "1.170.46",
+    "@mui/material": "9.6.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -1596,19 +1596,19 @@ export default defineConfig({
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1650,29 +1650,29 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "styled-components": "6.6.0"
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1714,7 +1714,7 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -1723,19 +1723,19 @@ export default defineConfig({
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1777,30 +1777,30 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "tailwindcss": "4.3.3",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1844,37 +1844,37 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "tailwind-merge": "3.7.0"
+    "tailwind-merge": "3.7.3"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "prettier": "3.10.3",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1918,36 +1918,36 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "styled-components": "6.6.0"
+    "react-redux": "9.3.3",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -1989,35 +1989,35 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0"
+    "react-redux": "9.3.3"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2061,31 +2061,31 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@mui/material": "9.6.0",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0"
+    "react-redux": "9.3.3"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2127,31 +2127,31 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "styled-components": "6.6.0"
+    "react-redux": "9.3.3",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2193,30 +2193,30 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0"
+    "react-redux": "9.3.3"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2258,32 +2258,32 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0"
+    "react-redux": "9.3.3"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "tailwindcss": "4.3.3",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2327,39 +2327,39 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "tailwind-merge": "3.7.0"
+    "react-redux": "9.3.3",
+    "tailwind-merge": "3.7.3"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "prettier": "3.10.3",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2403,35 +2403,35 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "styled-components": "6.6.0",
-    "zustand": "5.0.16"
+    "styled-components": "6.7.0",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2473,34 +2473,34 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "zustand": "5.0.16"
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2544,30 +2544,30 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
-    "@tanstack/react-router": "1.170.46",
+    "@mui/material": "9.6.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "zustand": "5.0.16"
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2609,30 +2609,30 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "styled-components": "6.6.0",
-    "zustand": "5.0.16"
+    "styled-components": "6.7.0",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2674,29 +2674,29 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "zustand": "5.0.16"
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2738,31 +2738,31 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "zustand": "5.0.16"
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "tailwindcss": "4.3.3",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2806,38 +2806,38 @@ export default defineConfig({
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "tailwind-merge": "3.7.0",
-    "zustand": "5.0.16"
+    "tailwind-merge": "3.7.3",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "10.13.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.15.1",
     "jsdom": "29.1.1",
-    "prettier": "3.9.10",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "prettier": "3.10.3",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2881,32 +2881,32 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0"
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -2955,31 +2955,31 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4"
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3030,27 +3030,27 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
+    "@mui/material": "9.6.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4"
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3101,25 +3101,25 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0"
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3170,24 +3170,24 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4"
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3238,26 +3238,26 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4"
+    "react-router": "7.18.8"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3310,33 +3310,33 @@ export default defineConfig({
   "dependencies": {
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "tailwind-merge": "3.7.0"
+    "react-router": "7.18.8",
+    "tailwind-merge": "3.7.3"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3387,34 +3387,34 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@reduxjs/toolkit": "2.13.0",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3463,33 +3463,33 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@reduxjs/toolkit": "2.13.0",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3540,29 +3540,29 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
-    "@reduxjs/toolkit": "2.13.0",
+    "@mui/material": "9.6.0",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3611,29 +3611,29 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3682,28 +3682,28 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3752,30 +3752,30 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
+    "@reduxjs/toolkit": "2.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3826,37 +3826,37 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
+    "@reduxjs/toolkit": "2.17.0",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "react-router": "7.18.4",
-    "tailwind-merge": "3.7.0"
+    "react-redux": "9.3.3",
+    "react-router": "7.18.8",
+    "tailwind-merge": "3.7.3"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3907,33 +3907,33 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -3982,32 +3982,32 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4058,28 +4058,28 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
+    "@mui/material": "9.6.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4130,26 +4130,26 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "styled-components": "6.6.0",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "styled-components": "6.7.0",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4200,25 +4200,25 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4269,27 +4269,27 @@ export default defineConfig({
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4342,34 +4342,34 @@ export default defineConfig({
   "dependencies": {
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "7.18.4",
-    "tailwind-merge": "3.7.0",
-    "zustand": "5.0.16"
+    "react-router": "7.18.8",
+    "tailwind-merge": "3.7.3",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4420,32 +4420,32 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "styled-components": "6.6.0"
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4494,9 +4494,9 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -4504,21 +4504,21 @@ export default defineConfig({
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4569,8 +4569,8 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
-    "@tanstack/react-router": "1.170.46",
+    "@mui/material": "9.6.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -4578,18 +4578,18 @@ export default defineConfig({
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4638,27 +4638,27 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "styled-components": "6.6.0"
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4707,7 +4707,7 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -4715,18 +4715,18 @@ export default defineConfig({
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4775,28 +4775,28 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4847,35 +4847,35 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "tailwind-merge": "3.7.0"
+    "tailwind-merge": "3.7.3"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -4926,34 +4926,34 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "styled-components": "6.6.0"
+    "react-redux": "9.3.3",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5002,33 +5002,33 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0"
+    "react-redux": "9.3.3"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5079,29 +5079,29 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@mui/material": "9.6.0",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0"
+    "react-redux": "9.3.3"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5150,29 +5150,29 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "styled-components": "6.6.0"
+    "react-redux": "9.3.3",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5221,28 +5221,28 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0"
+    "react-redux": "9.3.3"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5291,30 +5291,30 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0"
+    "react-redux": "9.3.3"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5365,37 +5365,37 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.13.0",
-    "@tanstack/react-router": "1.170.46",
+    "@reduxjs/toolkit": "2.17.0",
+    "@tanstack/react-router": "1.172.1",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.0",
-    "tailwind-merge": "3.7.0"
+    "react-redux": "9.3.3",
+    "tailwind-merge": "3.7.3"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5446,33 +5446,33 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "styled-components": "6.6.0",
-    "zustand": "5.0.16"
+    "styled-components": "6.7.0",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5521,32 +5521,32 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@mantine/core": "9.7.3",
-    "@mantine/hooks": "9.7.3",
-    "@tanstack/react-router": "1.170.46",
+    "@mantine/core": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "zustand": "5.0.16"
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5597,28 +5597,28 @@ export default defineConfig({
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.5.0",
-    "@tanstack/react-router": "1.170.46",
+    "@mui/material": "9.6.0",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "zustand": "5.0.16"
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5667,28 +5667,28 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "styled-components": "6.6.0",
-    "zustand": "5.0.16"
+    "styled-components": "6.7.0",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5737,27 +5737,27 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "zustand": "5.0.16"
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5806,29 +5806,29 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "zustand": "5.0.16"
+    "zustand": "5.1.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts
@@ -5879,36 +5879,36 @@ export default defineConfig({
     "build": "vp build"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-router": "1.172.1",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "lucide-react": "1.61.0",
-    "radix-ui": "1.8.1",
+    "lucide-react": "1.96.0",
+    "radix-ui": "1.10.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "tailwind-merge": "3.7.0",
-    "zustand": "5.0.16"
+    "tailwind-merge": "3.7.3",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
-    "@types/react": "19.3.0",
+    "@testing-library/user-event": "14.6.15",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.4.0",
     "jsdom": "29.1.1",
-    "shadcn": "4.22.1",
-    "tailwindcss": "4.3.3",
-    "tw-animate-css": "1.4.0",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "tw-animate-css": "1.5.0",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.12.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vitest": "5.0.5"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vitest": "5.1.2"
   }
 }
 ### vite.config.ts

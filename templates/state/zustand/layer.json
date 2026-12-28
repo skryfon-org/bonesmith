@@ -2,7 +2,7 @@
   "$schema": "../../layer.schema.json",
   "label": "Zustand",
   "hint": "small hook-based stores",
-  "dependencies": { "zustand": "5.0.16" },
+  "dependencies": { "zustand": "5.1.1" },
   "steering": [
     {
       "target": "structure.md",
