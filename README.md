@@ -15,7 +15,7 @@ The CLI asks for the project type, toolchain, routing, state, UI library, stylin
 
 If a step fails, the CLI prints the exact command to re-run and keeps the project.
 
-You need Node.js 24.11 or newer, and git.
+You need Node.js 24.11 or newer, and git. macOS and Linux are supported; Windows is untested.
 
 ## Usage
 
@@ -98,7 +98,7 @@ Every option is a folder under `templates/<axis>/<option>/`, containing a `layer
 
 ## Releasing
 
-Releases are published from CI only. Push a `v<version>` tag that matches `package.json`. `release.yml` then runs the full matrix for that commit, checks the tarball, and runs `npm publish --provenance`.
+Releases are published from CI only, by pushing a `v<version>` tag. See [`RELEASING.md`](RELEASING.md) for the checklist, versioning rules and what to do about a bad release.
 
 ## License
 
