@@ -35,13 +35,18 @@ export const combos: readonly Combo[] = [
   app("vp-rtk-cssinjs", "vite-plus", "tanstack-router", "redux-toolkit", "none", "css-in-js", "npm"),
   app("vite-shadcn", "vite", "tanstack-router", "zustand", "shadcn", "tailwind", "yarn"),
   app("vp-mui", "vite-plus", "react-router", "none", "mui", "css-modules", "bun"),
-  // Library: every styling and UI option, both toolchains, package managers rotating.
+  // Library: every styling and UI option; every package manager with both toolchains.
   lib("vp-shadcn", "vite-plus", "shadcn", "tailwind", "pnpm"),
   lib("vite-tailwind", "vite", "none", "tailwind", "npm"),
   lib("vp-mui", "vite-plus", "mui", "css-modules", "yarn"),
   lib("vite-mantine", "vite", "mantine", "css-modules", "bun"),
   lib("vp-cssinjs", "vite-plus", "none", "css-in-js", "pnpm"),
   lib("vite-cssinjs", "vite", "none", "css-in-js", "npm"),
+  // What `npm create bonesmith my-lib -- --yes --type library` generates.
+  lib("vp-tailwind", "vite-plus", "none", "tailwind", "npm"),
+  lib("vp-mantine", "vite-plus", "mantine", "css-modules", "bun"),
+  lib("vite-mui", "vite", "mui", "css-modules", "pnpm"),
+  lib("vite-shadcn", "vite", "shadcn", "tailwind", "yarn"),
 ];
 
 /** CLI flags for a combination (without the project name). */

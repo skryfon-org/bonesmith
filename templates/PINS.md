@@ -48,7 +48,7 @@ Every version in a `layer.json` must come from this table. Update the table and 
 | postcss-simple-vars | 7.0.1 | ui/mantine | |
 | @mui/mcp | 0.1.12 | ui/mui (MCP pin only) | |
 | @mantine/mcp-server | 9.9.2 | ui/mantine (MCP pin only) | |
-| storybook | 10.6.11 | addons/storybook | optional peer `vite-plus ^0.1.15 \|\| ^0.2.0` is unmet by 1.12.0; warning only |
+| storybook | 10.6.11 | addons/storybook | optional peer `vite-plus ^0.1.15 \|\| ^0.2.0` is unmet by 1.12.0; npm fails on it, so `toolchain/vite-plus` also overrides `vite-plus` in libraries |
 | @storybook/react-vite | 10.6.11 | addons/storybook | peer `vite ^5–^8` |
 | @storybook/addon-vitest | 10.6.11 | addons/storybook | peers `vitest ^4 \|\| ^5`, `@vitest/browser-playwright ^4 \|\| ^5` |
 | @storybook/addon-mcp | 10.6.11 | addons/storybook | serves `http://localhost:6006/mcp` while `storybook dev` runs |
