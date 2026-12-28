@@ -51,9 +51,13 @@ describe("matrix combinations", () => {
     }
   });
 
-  it("rotate every package manager in both types", () => {
+  // Package managers treat peer conflicts differently (npm fails where pnpm and yarn only warn).
+  it("use every package manager with both toolchains, in both types", () => {
     for (const type of ["app", "library"]) {
-      expect(new Set(ofType(type).map((c) => c.pm)), type).toEqual(new Set(PACKAGE_MANAGERS));
+      for (const toolchain of options("toolchain")) {
+        const pms = ofType(type).filter((c) => c.selections.toolchain === toolchain).map((c) => c.pm);
+        expect(new Set(pms), `${type} + ${toolchain}`).toEqual(new Set(PACKAGE_MANAGERS));
+      }
     }
   });
 });

@@ -38,14 +38,14 @@ Use a release candidate (`1.0.0-rc.1`) first for major versions and toolchain up
    ```
 
 5. `release.yml` checks the version, runs the tests, the tarball check and the full matrix, then waits for approval on the `npm` environment. Approve it.
-6. Check the published package from an empty directory. Use `@next` for a release candidate:
+6. Wait 5 minutes after the publish, because npm caches package listings and may not find the new version sooner. Then check the published package from an empty directory. Use `@next` for a release candidate:
 
    ```sh
    npm view create-bonesmith dist-tags
    npm create bonesmith@latest my-app -- --yes
    ```
 
-   For a release candidate, repeat with `pnpm create`, `yarn create` and `bun create`.
+   For a release candidate, repeat with `pnpm create`, `yarn create` and `bun create`, and with `--type library`.
 7. Create the GitHub release and edit the notes so they lead with what changed for users. Add `--prerelease` for a release candidate:
 
    ```sh
@@ -57,7 +57,7 @@ If the workflow fails before publishing, fix the problem on `main` and release t
 ## Updating pins
 
 - Change `templates/PINS.md` and the `layer.json` files together. Every pin is an exact version.
-- When `vite-plus` changes, pin `@voidzero-dev/vite-plus-core`, `vitest` and `@vitest/browser-playwright` to the exact versions it depends on (`npm view vite-plus@<version> dependencies peerDependencies`). `vite-plus-core` has its own version numbers.
+- When `vite-plus` changes, update its version in both places in `templates/toolchain/vite-plus/layer.json`, and pin `@voidzero-dev/vite-plus-core`, `vitest` and `@vitest/browser-playwright` to the exact versions it depends on (`npm view vite-plus@<version> dependencies peerDependencies`). `vite-plus-core` has its own version numbers.
 - When Playwright changes, update `PLAYWRIGHT_VERSION` in `.github/workflows/matrix.yml` too.
 - Run the full matrix before merging.
 
