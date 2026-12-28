@@ -60,8 +60,7 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm run check:pack
-      # With npm trusted publishing configured for this workflow, no token is needed.
-      # Otherwise set the NPM_TOKEN secret on the `npm` environment.
+      # Uses npm trusted publishing (OIDC), so there is no token. Setup: RELEASING.md.
       # Prereleases (1.0.0-rc.1) go to the `next` dist-tag; stable versions go to `latest`.
       - name: Publish
         run: |
@@ -70,5 +69,3 @@ jobs:
             *) dist_tag=latest ;;
           esac
           npm publish --provenance --access public --tag "$dist_tag"
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

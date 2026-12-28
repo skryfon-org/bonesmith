@@ -82,8 +82,7 @@ Never reuse a version number.
 ## npm setup (once)
 
 - The GitHub environment `npm` requires a reviewer and only allows `v*` tags.
-- npm only allows trusted publishing for a package that already exists. The first publish uses a short-lived `NPM_TOKEN` secret on the `npm` environment.
-- After the first publish, add a trusted publisher on npm: organisation `skryfon-org`, repository `bonesmith`, workflow `release.yml`, environment `npm`. Then delete the secret and revoke the token.
+- `create-bonesmith` has a trusted publisher on npm: organisation `skryfon-org`, repository `bonesmith`, workflow `release.yml`, environment `npm`. The workflow uses no npm token.
 - A new trusted publisher expires unless it completes a publish within 2 days, so add it right before the next release.
 
 ## Scope of v1
