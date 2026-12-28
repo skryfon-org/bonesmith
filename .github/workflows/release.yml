@@ -62,6 +62,13 @@ jobs:
       - run: npm run check:pack
       # With npm trusted publishing configured for this workflow, no token is needed.
       # Otherwise set the NPM_TOKEN secret on the `npm` environment.
-      - run: npm publish --provenance --access public
+      # Prereleases (1.0.0-rc.1) go to the `next` dist-tag; stable versions go to `latest`.
+      - name: Publish
+        run: |
+          case "$GITHUB_REF_NAME" in
+            *-*) dist_tag=next ;;
+            *) dist_tag=latest ;;
+          esac
+          npm publish --provenance --access public --tag "$dist_tag"
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

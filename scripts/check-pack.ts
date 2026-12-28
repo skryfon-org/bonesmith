@@ -1,7 +1,8 @@
 // Checks the npm tarball file list (`npm run check:pack`). Runs `npm pack`, so it lives outside
-// the unit suite. Fails if anything outside the allowed set is packed, or a required file is missing.
+// the unit suite. Fails if anything outside the allowed set is packed, a required file is missing,
+// or a packed file still has merge-conflict markers.
 import { execFileSync } from "node:child_process";
-import { readdirSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -21,6 +22,7 @@ const packed = new Set(result.files.map((f) => f.path));
 const problems: string[] = [];
 for (const path of packed) {
   if (!ROOT_FILES.includes(path) && !path.startsWith("dist/") && !path.startsWith("templates/")) problems.push(`unexpected file in tarball: ${path}`);
+  if (/^(?:<{7}|>{7}) /m.test(readFileSync(join(repo, path), "utf8"))) problems.push(`merge-conflict markers in: ${path}`);
 }
 for (const path of REQUIRED) {
   if (!packed.has(path)) problems.push(`missing from tarball: ${path}`);
