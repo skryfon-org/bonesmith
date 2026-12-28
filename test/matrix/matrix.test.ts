@@ -81,7 +81,11 @@ describe.runIf(selected.length > 0)("matrix", () => {
 
     if (combo.selections.type !== "library") return;
 
-    // 2. Library extras: build-storybook, and the published files.
+    // 2. Verify leaves nothing uncommitted. Outside CI, Storybook writes .storybook/storybook.lock on its
+    // first run; it skips that on CI servers, so don't expect the file itself here.
+    expect(execFileSync("git", ["status", "--porcelain"], { cwd: project, encoding: "utf8" })).toBe("");
+
+    // 3. Library extras: build-storybook, and the published files.
     const sb = await run([...PM[combo.pm].run, "build-storybook"], project, log);
     expect(sb, `build-storybook failed; log: ${log}\n${tail(log)}`).toBe(0);
 

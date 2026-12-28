@@ -29,7 +29,8 @@ export const PM: Readonly<Record<PackageManager, PmCommands>> = {
   yarn: {
     // Yarn 4 enables immutable installs when CI is set; a new project must create its lockfile.
     install: ["yarn", "install", "--no-immutable"],
-    exec: ["yarn"],
+    // -B: binaries only. Plain `yarn storybook` would run the project's `storybook` script instead.
+    exec: ["yarn", "run", "-B"],
     run: ["yarn", "run"],
     probe: npmView,
     extraFiles: { ".yarnrc.yml": "nodeLinker: node-modules\n" },

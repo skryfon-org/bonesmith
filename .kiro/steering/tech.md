@@ -31,7 +31,7 @@ TypeScript is pinned to 6.0.3, not 7.x: `typescript-eslint@8.72.0` supports `typ
 - Fail loudly. Missing or duplicate anchors, file collisions without override, agent name collisions and unknown layer references are errors, never silent skips.
 - Dependency versions live only in `layer.json` files, pinned exactly. No `latest`, no `^`/`~` ranges, no unpinned `npx -y`. One exception (decided 2026-10-25): library `peerDependencies` may be `^<major>.<minor>.0`, and must sit next to an exact `devDependencies` pin that satisfies the range (render checks this).
 - pnpm 12 rejects unreviewed dependency build scripts. Layers decide them in `buildScripts` (`{ "esbuild": false }`); render writes them as `allowBuilds` in the generated `pnpm-workspace.yaml`. Other package managers ignore the field.
-- `postInstall` commands run only through the package manager's local exec (`pnpm exec`, `npx --no`, `yarn`, `bunx --no-install`) against binaries of pinned dependencies. Never a download.
+- `postInstall` commands run only through the package manager's local exec (`pnpm exec`, `npx --no`, `yarn run -B`, `bunx --no-install`) against binaries of pinned dependencies. Never a download.
 - Toolchain is strict: default `vite-plus`; if it can't be resolved or Node is unsupported, exit with an error. No automatic or prompted fallback.
 - Keep layer content (steering text, agent prompts, MCP entries) as plain data so it can later be emitted in other formats (e.g. Kiro powers).
 - Keep dependencies of the scaffolder itself minimal and pinned.

@@ -123,7 +123,7 @@ Build is native per toolchain, ESM only:
 
 Storybook pins (`storybook`, `@storybook/react-vite`, `@storybook/addon-vitest`, `@storybook/addon-mcp`, `@vitest/browser-playwright`, `playwright`, `vite-plugin-dts`) are set in plan task 1 and live only in `layer.json`.
 
-`postInstall` (`addons/storybook`: `[["playwright", "install", "chromium"]]`) runs through the package manager's local exec only (`pnpm exec`, `npx --no`, `yarn`, `bunx --no-install`), never a download. The first argv element must be a binary of a pinned dependency in the resolved layer set (lint-checked). It runs after install and before the initial commit. A failure is reported with the exact re-run command and the project is kept.
+`postInstall` (`addons/storybook`: `[["playwright", "install", "chromium"], ["storybook", "build", "--output-dir", "node_modules/.cache/storybook-static"]]`) runs through the package manager's local exec only (`pnpm exec`, `npx --no`, `yarn run -B`, `bunx --no-install`), never a download. The first argv element must be a binary of a pinned dependency in the resolved layer set (lint-checked). It runs after install and before the initial commit. The `storybook build` run makes Storybook write `.storybook/storybook.lock`, which it asks to have committed, before the initial commit. A failure is reported with the exact re-run command and the project is kept.
 
 ## 5. Kiro output
 

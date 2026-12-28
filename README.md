@@ -15,6 +15,12 @@ The CLI asks for the project type, toolchain, routing, state, UI library, stylin
 
 If a step fails, the CLI prints the exact command to re-run and keeps the project.
 
+Already using [Vite+](https://viteplus.dev/guide/create)? This runs the same CLI:
+
+```sh
+vp create bonesmith -- my-app
+```
+
 You need Node.js 24.11 or newer, and git. macOS and Linux are supported; Windows is untested.
 
 ## Usage
@@ -95,6 +101,10 @@ npm run check:pack      # check the npm tarball file list
 To try the CLI locally, run `npm run build`, then `node /path/to/bonesmith/dist/index.js my-app` from an empty directory.
 
 Every option is a folder under `templates/<axis>/<option>/`, containing a `layer.json`, files and Kiro content. Adding an option means adding a folder; the core code doesn't change. Version pins and their reasons are listed in [`templates/PINS.md`](templates/PINS.md).
+
+## Contributing
+
+Bug reports, fixes and new template options are welcome. Start with [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Releasing
 

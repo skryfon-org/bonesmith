@@ -51,7 +51,7 @@ describe("cli end-to-end (fake runner)", () => {
       ["git --version", "temp"],
       ["git init", "target"],
       ["yarn install --no-immutable", "target"],
-      ["yarn playwright install chromium", "target"],
+      ["yarn run -B playwright install chromium", "target"],
       ["git add -A", "target"],
       [`git commit -m ${COMMIT_MESSAGE}`, "target"],
       ["yarn run build", "target"],

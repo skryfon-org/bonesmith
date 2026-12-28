@@ -22,6 +22,12 @@
       "playwright",
       "install",
       "chromium"
+    ],
+    [
+      "storybook",
+      "build",
+      "--output-dir",
+      "node_modules/.cache/storybook-static"
     ]
   ],
   "mcpServers": {

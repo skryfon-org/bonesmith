@@ -6,7 +6,7 @@ describe("PM table", () => {
   it("has install / exec / run per package manager", () => {
     expect(PM.pnpm).toMatchObject({ install: ["pnpm", "install"], exec: ["pnpm", "exec"], run: ["pnpm", "run"] });
     expect(PM.npm).toMatchObject({ install: ["npm", "install"], exec: ["npx", "--no", "--"], run: ["npm", "run"] });
-    expect(PM.yarn).toMatchObject({ install: ["yarn", "install", "--no-immutable"], exec: ["yarn"], run: ["yarn", "run"] });
+    expect(PM.yarn).toMatchObject({ install: ["yarn", "install", "--no-immutable"], exec: ["yarn", "run", "-B"], run: ["yarn", "run"] });
     expect(PM.bun).toMatchObject({ install: ["bun", "install"], exec: ["bunx", "--no-install"], run: ["bun", "run"] });
   });
 
