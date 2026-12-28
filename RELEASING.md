@@ -45,7 +45,7 @@ Use a release candidate (`1.0.0-rc.1`) first for major versions and toolchain up
    npm create bonesmith@latest my-app -- --yes
    ```
 
-   For a release candidate, repeat with `pnpm create`, `yarn create` and `bun create`, and with `--type library`.
+   For a release candidate, repeat with `pnpm create`, `yarn create` and `bun create`, and with `--type library`. Use the exact version (`bonesmith@<version>`) instead of a tag, because pnpm can reuse an earlier download.
 7. Create the GitHub release and edit the notes so they lead with what changed for users. Add `--prerelease` for a release candidate:
 
    ```sh
@@ -85,6 +85,6 @@ Never reuse a version number.
 - `create-bonesmith` has a trusted publisher on npm: organisation `skryfon-org`, repository `bonesmith`, workflow `release.yml`, environment `npm`. The workflow uses no npm token.
 - A new trusted publisher expires unless it completes a publish within 2 days, so add it right before the next release.
 
-## Scope of v1
+## Scope
 
-Fixes only until `1.0.0` is out. The non-goals in [`.kiro/steering/product.md`](.kiro/steering/product.md) need a spec change first.
+The non-goals in [`.kiro/steering/product.md`](.kiro/steering/product.md) need a spec change first.

@@ -1,6 +1,6 @@
 {
   "name": "create-bonesmith",
-  "version": "1.0.0-rc.2",
+  "version": "1.0.0",
   "description": "Scaffold a ready-to-build React 19 app or component library with a matching .kiro setup.",
   "type": "module",
   "license": "MIT",
