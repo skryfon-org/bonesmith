@@ -81,10 +81,9 @@ describe.runIf(selected.length > 0)("matrix", () => {
 
     if (combo.selections.type !== "library") return;
 
-    // 2. The initial commit holds everything, including the lock file Storybook writes and asks to commit.
-    const git = (...args: string[]): string => execFileSync("git", args, { cwd: project, encoding: "utf8" }).trim();
-    expect(git("ls-files", ".storybook/storybook.lock")).toBe(".storybook/storybook.lock");
-    expect(git("status", "--porcelain")).toBe("");
+    // 2. Verify leaves nothing uncommitted. Outside CI, Storybook writes .storybook/storybook.lock on its
+    // first run; it skips that on CI servers, so don't expect the file itself here.
+    expect(execFileSync("git", ["status", "--porcelain"], { cwd: project, encoding: "utf8" })).toBe("");
 
     // 3. Library extras: build-storybook, and the published files.
     const sb = await run([...PM[combo.pm].run, "build-storybook"], project, log);
