@@ -57,7 +57,7 @@ If the workflow fails before publishing, fix the problem on `main` and release t
 ## Updating pins
 
 - Change `templates/PINS.md` and the `layer.json` files together. Every pin is an exact version.
-- Keep `vite-plus`, `@voidzero-dev/vite-plus-core` and `vitest` in step.
+- When `vite-plus` changes, pin `@voidzero-dev/vite-plus-core`, `vitest` and `@vitest/browser-playwright` to the exact versions it depends on (`npm view vite-plus@<version> dependencies peerDependencies`). `vite-plus-core` has its own version numbers.
 - When Playwright changes, update `PLAYWRIGHT_VERSION` in `.github/workflows/matrix.yml` too.
 - Run the full matrix before merging.
 

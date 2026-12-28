@@ -6,7 +6,7 @@
     "styling/tailwind"
   ],
   "devDependencies": {
-    "postcss": "8.5.31",
+    "postcss": "8.5.35",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1"
   },
@@ -15,9 +15,9 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mantine/mcp-server@9.7.3"
+        "@mantine/mcp-server@9.9.2"
       ],
-      "pin": "@mantine/mcp-server@9.7.3"
+      "pin": "@mantine/mcp-server@9.9.2"
     }
   },
   "patches": [
@@ -41,8 +41,8 @@
         "type": "app"
       },
       "dependencies": {
-        "@mantine/core": "9.7.3",
-        "@mantine/hooks": "9.7.3"
+        "@mantine/core": "9.9.2",
+        "@mantine/hooks": "9.9.2"
       },
       "patches": [
         {
@@ -73,8 +73,8 @@
         "@mantine/hooks": "^9.7.0"
       },
       "devDependencies": {
-        "@mantine/core": "9.7.3",
-        "@mantine/hooks": "9.7.3"
+        "@mantine/core": "9.9.2",
+        "@mantine/hooks": "9.9.2"
       },
       "patches": [
         {

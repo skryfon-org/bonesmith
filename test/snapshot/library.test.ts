@@ -104,7 +104,7 @@ describe("library combinations", () => {
     checkSteering(tree);
     checkAgents(tree, servers);
     checkMcp(tree, servers);
-    expect(text(tree, ".kiro/steering/tech.md")).toContain("- `storybook`: `@storybook/addon-mcp@10.6.3`, requires `npm run storybook` running");
+    expect(text(tree, ".kiro/steering/tech.md")).toContain("- `storybook`: `@storybook/addon-mcp@10.6.11`, requires `npm run storybook` running");
     expect(text(tree, ".kiro/steering/tech.md")).toContain("## Library build");
     expect((JSON.parse(text(tree, ".kiro/agents/feature-builder.json")) as { prompt: string }).prompt).toContain("export from src/index.ts");
   });

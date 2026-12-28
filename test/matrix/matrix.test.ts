@@ -1,17 +1,16 @@
 // Matrix project only (`npm run test:matrix`): real scaffold + install + build + lint + test per
-// combination. Needs `npm run build` first, network access, and the combo's package manager.
+// combination, using the CLI installed from its npm tarball. Needs `npm run build` first, network access, and the combo's package manager.
 // Filter with MATRIX_COMBO=<id>[,<id>...]. Logs go to MATRIX_LOG_DIR (default: matrix-logs/).
-import { spawn } from "node:child_process";
+import { execFileSync, spawn } from "node:child_process";
 import { closeSync, existsSync, mkdirSync, mkdtempSync, openSync, readdirSync, readFileSync, realpathSync, rmSync, writeSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterAll, afterEach, beforeAll, describe, expect, it } from "vitest";
 import { PM } from "../../src/pm.ts";
 import { comboFlags, combos, type Combo } from "./combinations.ts";
 
 const repo = fileURLToPath(new URL("../../", import.meta.url));
-const cli = join(repo, "dist", "index.js");
 const logDir = resolve(repo, process.env.MATRIX_LOG_DIR ?? "matrix-logs");
 const TIMEOUT = 20 * 60 * 1000;
 
@@ -46,6 +45,22 @@ function tail(log: string, lines = 60): string {
   return readFileSync(log, "utf8").split("\n").slice(-lines).join("\n");
 }
 
+// Pack and install the CLI as a user gets it, so files or dependencies missing from the package fail here.
+let packDir = "";
+let cli = "";
+beforeAll(() => {
+  if (!existsSync(join(repo, "dist", "index.js"))) throw new Error("dist/index.js is missing; run `npm run build` first.");
+  packDir = realpathSync(mkdtempSync(join(tmpdir(), "bonesmith-pack-")));
+  execFileSync("npm", ["pack", "--ignore-scripts", "--pack-destination", packDir], { cwd: repo });
+  const tarball = readdirSync(packDir).find((f) => f.endsWith(".tgz"));
+  if (tarball === undefined) throw new Error("npm pack wrote no tarball");
+  execFileSync("npm", ["install", "--prefix", packDir, "--no-audit", "--no-fund", join(packDir, tarball)], { cwd: packDir });
+  cli = join(packDir, "node_modules", ".bin", "create-bonesmith");
+}, 120_000);
+afterAll(() => {
+  if (packDir !== "") rmSync(packDir, { recursive: true, force: true });
+});
+
 let temp: string | undefined;
 afterEach(() => {
   if (temp !== undefined) rmSync(temp, { recursive: true, force: true });
@@ -54,7 +69,6 @@ afterEach(() => {
 
 describe.runIf(selected.length > 0)("matrix", () => {
   it.each(selected.map((c) => [c.id, c] as const))("%s", async (_, combo: Combo) => {
-    if (!existsSync(cli)) throw new Error("dist/index.js is missing; run `npm run build` first.");
     mkdirSync(logDir, { recursive: true });
     const log = join(logDir, `${combo.id}.log`);
     rmSync(log, { force: true });
@@ -62,7 +76,7 @@ describe.runIf(selected.length > 0)("matrix", () => {
     const project = join(temp, combo.id);
 
     // 1. Scaffold: the CLI installs, commits and verifies (build, lint, test) itself.
-    const code = await run([process.execPath, cli, combo.id, "--yes", ...comboFlags(combo)], temp, log);
+    const code = await run([cli, combo.id, "--yes", ...comboFlags(combo)], temp, log);
     expect(code, `create-bonesmith failed; log: ${log}\n${tail(log)}`).toBe(0);
 
     if (combo.selections.type !== "library") return;
