@@ -45,7 +45,7 @@ Use a release candidate (`1.0.0-rc.1`) first for major versions and toolchain up
    npm create bonesmith@latest my-app -- --yes
    ```
 
-   For a release candidate, repeat with `pnpm create`, `yarn create` and `bun create`, and with `--type library`. Use the exact version (`bonesmith@<version>`) instead of a tag, because pnpm can reuse an earlier download.
+   For a release candidate, repeat with `pnpm create`, `yarn create` and `bun create`, and with `--type library`. Use the exact version (`bonesmith@<version>`) instead of a tag, because pnpm can reuse an earlier download. Yarn blocks versions less than a day old by default (`YN0016`, "quarantined"); to check sooner, set `YARN_NPM_MINIMAL_AGE_GATE=0` for that command, and mention the delay in the release notes.
 7. Create the GitHub release and edit the notes so they lead with what changed for users. Add `--prerelease` for a release candidate:
 
    ```sh
@@ -82,7 +82,8 @@ Never reuse a version number.
 ## npm setup (once)
 
 - The GitHub environment `npm` requires a reviewer and only allows `v*` tags.
-- `create-bonesmith` has a trusted publisher on npm: organisation `skryfon-org`, repository `bonesmith`, workflow `release.yml`, environment `npm`. The workflow uses no npm token.
+- `create-bonesmith` has a trusted publisher on npm: organisation `skryfon-org`, repository `bonesmith`, workflow `release.yml`, environment `npm`, with `npm publish` selected under **Allowed actions** (new publishers only allow `npm stage publish` by default). The workflow uses no npm token.
+- npm doesn't check these values when you save them. If they are wrong, the publish step fails with a 404. Delete the publisher, create it again, then re-run the failed job.
 - A new trusted publisher expires unless it completes a publish within 2 days, so add it right before the next release.
 
 ## Scope
