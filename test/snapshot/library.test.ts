@@ -92,7 +92,7 @@ describe("library combinations", () => {
     expect(vite).toContain('name: "storybook"');
     expect(vite).toContain(combo.selections.toolchain === "vite-plus" ? "pack: {" : "lib: {");
 
-    expect(postInstall).toEqual([["playwright", "install", "chromium"]]);
+    expect(postInstall).toEqual([["playwright", "install", "chromium"], ["storybook", "build", "--output-dir", "node_modules/.cache/storybook-static"]]);
     expect(nextSteps).toBe("npm run storybook");
 
     // .kiro

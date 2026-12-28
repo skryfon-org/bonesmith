@@ -67,7 +67,7 @@ describe("install: success", () => {
   it.each([
     ["pnpm", "pnpm exec playwright install chromium", "pnpm view", "pnpm install", "pnpm run build"],
     ["npm", "npx --no -- playwright install chromium", "npm view", "npm install", "npm run build"],
-    ["yarn", "yarn playwright install chromium", "npm view", "yarn install --no-immutable", "yarn run build"],
+    ["yarn", "yarn run -B playwright install chromium", "npm view", "yarn install --no-immutable", "yarn run build"],
     ["bun", "bunx --no-install playwright install chromium", "npm view", "bun install", "bun run build"],
   ])("maps commands for %s", async (pm, exec, probe, installCmd, build) => {
     const { fs, input } = setup({ pm: pm as PackageManager });

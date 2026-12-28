@@ -42,7 +42,7 @@ The user-facing command and everything that touches the outside world: flags and
 2. THE installer SHALL be the only module that runs external processes, and SHALL run them through an injected `ProcessRunner` using argv arrays without a shell.
 3. THE preflight SHALL check `git` is available and that each pinned package of a layer with `engines` can be fetched from the registry. IF it fails THEN THE installer SHALL remove the temp dir, leave the target untouched, and report the fix (for the toolchain: "re-run with `--toolchain vite`").
 4. THE move SHALL rename the temp dir to the target, falling back to copy + remove across devices, and SHALL keep an existing empty target.
-5. THE installer SHALL run each `postInstall` argv with the package manager's local exec: `pnpm exec`, `npx --no --`, `yarn`, `bunx --no-install`.
+5. THE installer SHALL run each `postInstall` argv with the package manager's local exec: `pnpm exec`, `npx --no --`, `yarn run -B`, `bunx --no-install`.
 6. THE initial commit SHALL be `git add -A` + `git commit -m "chore: initial commit from create-bonesmith"`; the installer SHALL NOT change git config. IF git has no identity THEN the step SHALL fail with the fix.
 7. IF any step after the move fails THEN THE installer SHALL stop the remaining non-verify steps, keep the project, and report `cd <dir> && <exact command>`.
 8. WHERE the package manager is yarn THE rendered project SHALL include `.yarnrc.yml` with `nodeLinker: node-modules`.

@@ -51,7 +51,7 @@ test/unit/{cli,pm,install,report}.test.ts
 |---|---|---|---|---|---|
 | pnpm | `pnpm install` | `pnpm exec` | `pnpm run` | `pnpm view <spec> version` | – |
 | npm | `npm install` | `npx --no --` | `npm run` | `npm view <spec> version` | – |
-| yarn | `yarn install --no-immutable` (Yarn 4 is immutable under `CI`; a new project must write its lockfile) | `yarn` | `yarn run` | `npm view <spec> version` | `.yarnrc.yml`: `nodeLinker: node-modules` |
+| yarn | `yarn install --no-immutable` (Yarn 4 is immutable under `CI`; a new project must write its lockfile) | `yarn run -B` | `yarn run` | `npm view <spec> version` | `.yarnrc.yml`: `nodeLinker: node-modules` |
 | bun | `bun install` | `bunx --no-install` | `bun run` | `npm view <spec> version` | – |
 
 - The probe uses `npm view` for yarn and bun too: `npm` ships with Node and the probe only needs registry metadata. The 06 matrix confirms this with custom registries.
