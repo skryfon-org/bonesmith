@@ -61,7 +61,7 @@
     "type": "git",
     "url": "git+https://github.com/skryfon-org/bonesmith.git"
   },
-  "homepage": "https://github.com/skryfon-org/bonesmith#readme",
+  "homepage": "https://bonesmith.skryfonlabs.com/",
   "bugs": {
     "url": "https://github.com/skryfon-org/bonesmith/issues"
   }
