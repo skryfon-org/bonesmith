@@ -13,6 +13,7 @@ import { comboFlags, combos, type Combo } from "./combinations.ts";
 const repo = fileURLToPath(new URL("../../", import.meta.url));
 const logDir = resolve(repo, process.env.MATRIX_LOG_DIR ?? "matrix-logs");
 const TIMEOUT = 20 * 60 * 1000;
+const CLEANUP = 2 * 60 * 1000; // deleting node_modules is slow on Windows
 // npm and the CLI are .cmd files on Windows, which only start through a shell.
 const shell = process.platform === "win32";
 // realpathSync.native also expands Windows short names (RUNNER~1); otherwise modules load twice, once per spelling.
@@ -62,13 +63,13 @@ beforeAll(() => {
 }, 120_000);
 afterAll(() => {
   if (packDir !== "") rmSync(packDir, { recursive: true, force: true });
-});
+}, CLEANUP);
 
 let temp: string | undefined;
 afterEach(() => {
   if (temp !== undefined) rmSync(temp, { recursive: true, force: true });
   temp = undefined;
-});
+}, CLEANUP);
 
 describe.runIf(selected.length > 0)("matrix", () => {
   it.each(selected.map((c) => [c.id, c] as const))("%s", async (_, combo: Combo) => {
