@@ -13,19 +13,23 @@ import { comboFlags, combos, type Combo } from "./combinations.ts";
 const repo = fileURLToPath(new URL("../../", import.meta.url));
 const logDir = resolve(repo, process.env.MATRIX_LOG_DIR ?? "matrix-logs");
 const TIMEOUT = 20 * 60 * 1000;
+const CLEANUP = 2 * 60 * 1000; // deleting node_modules is slow on Windows
+// npm and the CLI are .cmd files on Windows, which only start through a shell.
+const shell = process.platform === "win32";
+// realpathSync.native also expands Windows short names (RUNNER~1); otherwise modules load twice, once per spelling.
 
 const filter = (process.env.MATRIX_COMBO ?? "").split(",").map((s) => s.trim()).filter((s) => s !== "");
 const unknown = filter.filter((id) => !combos.some((c) => c.id === id));
 if (unknown.length > 0) throw new Error(`MATRIX_COMBO: unknown combination(s) ${unknown.join(", ")}`);
 const selected = filter.length > 0 ? combos.filter((c) => filter.includes(c.id)) : combos;
 
-/** Runs argv (no shell), appending output to the log file. Resolves with the exit code. */
+/** Runs argv, appending output to the log file. Resolves with the exit code. */
 function run(argv: readonly string[], cwd: string, log: string): Promise<number> {
   const fd = openSync(log, "a");
   writeSync(fd, `\n$ ${argv.join(" ")}   (in ${cwd})\n`);
   return new Promise((done) => {
     const [cmd = "", ...args] = argv;
-    const child = spawn(cmd, args, { cwd, shell: false, stdio: ["ignore", fd, fd], env: { ...process.env, CI: "1" } });
+    const child = spawn(cmd, args, { cwd, shell, stdio: ["ignore", fd, fd], env: { ...process.env, CI: "1" } });
     const finish = (code: number): void => {
       writeSync(fd, `\n[exit ${code}]\n`);
       closeSync(fd);
@@ -50,29 +54,29 @@ let packDir = "";
 let cli = "";
 beforeAll(() => {
   if (!existsSync(join(repo, "dist", "index.js"))) throw new Error("dist/index.js is missing; run `npm run build` first.");
-  packDir = realpathSync(mkdtempSync(join(tmpdir(), "bonesmith-pack-")));
-  execFileSync("npm", ["pack", "--ignore-scripts", "--pack-destination", packDir], { cwd: repo });
+  packDir = realpathSync.native(mkdtempSync(join(tmpdir(), "bonesmith-pack-")));
+  execFileSync("npm", ["pack", "--ignore-scripts", "--pack-destination", packDir], { cwd: repo, shell });
   const tarball = readdirSync(packDir).find((f) => f.endsWith(".tgz"));
   if (tarball === undefined) throw new Error("npm pack wrote no tarball");
-  execFileSync("npm", ["install", "--prefix", packDir, "--no-audit", "--no-fund", join(packDir, tarball)], { cwd: packDir });
+  execFileSync("npm", ["install", "--prefix", packDir, "--no-audit", "--no-fund", join(packDir, tarball)], { cwd: packDir, shell });
   cli = join(packDir, "node_modules", ".bin", "create-bonesmith");
 }, 120_000);
 afterAll(() => {
   if (packDir !== "") rmSync(packDir, { recursive: true, force: true });
-});
+}, CLEANUP);
 
 let temp: string | undefined;
 afterEach(() => {
   if (temp !== undefined) rmSync(temp, { recursive: true, force: true });
   temp = undefined;
-});
+}, CLEANUP);
 
 describe.runIf(selected.length > 0)("matrix", () => {
   it.each(selected.map((c) => [c.id, c] as const))("%s", async (_, combo: Combo) => {
     mkdirSync(logDir, { recursive: true });
     const log = join(logDir, `${combo.id}.log`);
     rmSync(log, { force: true });
-    temp = realpathSync(mkdtempSync(join(tmpdir(), "bonesmith-matrix-")));
+    temp = realpathSync.native(mkdtempSync(join(tmpdir(), "bonesmith-matrix-")));
     const project = join(temp, combo.id);
 
     // 1. Scaffold: the CLI installs, commits and verifies (build, lint, test) itself.

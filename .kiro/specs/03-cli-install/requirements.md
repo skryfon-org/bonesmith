@@ -39,7 +39,7 @@ The user-facing command and everything that touches the outside world: flags and
 
 #### Acceptance criteria
 1. THE installer SHALL run, in order: preflight, move, `git init`, package install, `postInstall`, initial commit, verify.
-2. THE installer SHALL be the only module that runs external processes, and SHALL run them through an injected `ProcessRunner` using argv arrays without a shell.
+2. THE installer SHALL be the only module that runs external processes, and SHALL run them through an injected `ProcessRunner` using argv arrays without a shell (package managers on Windows go through cmd.exe; see design §5).
 3. THE preflight SHALL check `git` is available and that each pinned package of a layer with `engines` can be fetched from the registry. IF it fails THEN THE installer SHALL remove the temp dir, leave the target untouched, and report the fix (for the toolchain: "re-run with `--toolchain vite`").
 4. THE move SHALL rename the temp dir to the target, falling back to copy + remove across devices, and SHALL keep an existing empty target.
 5. THE installer SHALL run each `postInstall` argv with the package manager's local exec: `pnpm exec`, `npx --no --`, `yarn run -B`, `bunx --no-install`.

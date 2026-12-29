@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { detectPm, isPackageManager, PM, pmVars } from "../../src/pm.ts";
-import { resolveCommand } from "../../src/process.ts";
+import { shellLine } from "../../src/process.ts";
 
 describe("PM table", () => {
   it("has install / exec / run per package manager", () => {
@@ -52,10 +52,16 @@ describe("pmVars", () => {
   });
 });
 
-describe("resolveCommand", () => {
-  it("appends .cmd for PM shims on Windows only", () => {
-    expect(resolveCommand(["npm", "install"], "win32")).toEqual(["npm.cmd", ["install"]]);
-    expect(resolveCommand(["git", "init"], "win32")).toEqual(["git", ["init"]]);
-    expect(resolveCommand(["npm", "install"], "darwin")).toEqual(["npm", ["install"]]);
+describe("shellLine", () => {
+  it("uses a shell for package managers on Windows only", () => {
+    expect(shellLine(["npm", "view", "@scope/pkg@1.0.0", "version"], "win32")).toBe("npm view @scope/pkg@1.0.0 version");
+    expect(shellLine(["git", "commit", "-m", "a & b"], "win32")).toBeUndefined();
+    expect(shellLine(["npm", "install"], "darwin")).toBeUndefined();
+  });
+
+  it("refuses arguments cmd.exe could interpret", () => {
+    for (const arg of ["a b", "a&b", "%PATH%", "a^b", '"a"', "a|b", "a>b", "a\nb", ""]) {
+      expect(() => shellLine(["npm", arg], "win32")).toThrow("to cmd.exe safely");
+    }
   });
 });

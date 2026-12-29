@@ -25,7 +25,7 @@ Already using [Vite+](https://viteplus.dev/guide/create)? This runs the same CLI
 vp create bonesmith -- my-app
 ```
 
-You need Node.js 24.11 or newer, and git. macOS and Linux are supported; Windows is untested.
+You need Node.js 24.11 or newer, and git. macOS, Linux and Windows are supported; Windows needs Bonesmith 1.0.2 or newer.
 
 ## Usage
 

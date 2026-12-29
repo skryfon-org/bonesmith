@@ -63,7 +63,7 @@ test/unit/{cli,pm,install,report}.test.ts
 ```ts
 interface ProcessRunner { run(argv: readonly string[], opts: { cwd: string; capture: boolean }): Promise<{ code: number; stdout: string; stderr: string }> }
 ```
-`spawnRunner`: `spawn(argv[0], argv.slice(1), { cwd, shell: false, stdio: capture ? "pipe" : "inherit" })`. On `win32`, package-manager binaries are `.cmd` shims that `shell: false` can't start, so `npm`, `npx`, `pnpm`, `yarn` get `.cmd` appended there (no extra dependency). Windows isn't in the CI matrix for v1; this is best effort. Spawn errors (`ENOENT`) map to `code: 127` with the message in `stderr`.
+`spawnRunner`: `spawn(argv[0], argv.slice(1), { cwd, shell: false, stdio: capture ? "pipe" : "inherit" })`. On `win32`, package managers are `.cmd` files that Node refuses to start with `shell: false` (`EINVAL`), so everything except `git` runs through cmd.exe there, and an argument with characters cmd.exe could interpret is an error. The CI matrix covers one combination per package manager on Windows. Spawn errors (`ENOENT`) map to `code: 127` with the message in `stderr`.
 
 ## 6. Install (`install.ts`)
 
