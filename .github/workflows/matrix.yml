@@ -87,7 +87,8 @@ jobs:
       - name: Set up yarn
         if: matrix.combo.pm == 'yarn'
         run: |
-          npm install -g "corepack@${COREPACK_VERSION}"
+          # --force: the Windows image already has yarn 1 in the way.
+          npm install -g --force "corepack@${COREPACK_VERSION}"
           corepack enable
           corepack prepare "yarn@${YARN_VERSION}" --activate
           echo "COREPACK_ENABLE_DOWNLOAD_PROMPT=0" >> "$GITHUB_ENV"

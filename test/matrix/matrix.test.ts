@@ -15,6 +15,7 @@ const logDir = resolve(repo, process.env.MATRIX_LOG_DIR ?? "matrix-logs");
 const TIMEOUT = 20 * 60 * 1000;
 // npm and the CLI are .cmd files on Windows, which only start through a shell.
 const shell = process.platform === "win32";
+// realpathSync.native also expands Windows short names (RUNNER~1); otherwise modules load twice, once per spelling.
 
 const filter = (process.env.MATRIX_COMBO ?? "").split(",").map((s) => s.trim()).filter((s) => s !== "");
 const unknown = filter.filter((id) => !combos.some((c) => c.id === id));
@@ -52,7 +53,7 @@ let packDir = "";
 let cli = "";
 beforeAll(() => {
   if (!existsSync(join(repo, "dist", "index.js"))) throw new Error("dist/index.js is missing; run `npm run build` first.");
-  packDir = realpathSync(mkdtempSync(join(tmpdir(), "bonesmith-pack-")));
+  packDir = realpathSync.native(mkdtempSync(join(tmpdir(), "bonesmith-pack-")));
   execFileSync("npm", ["pack", "--ignore-scripts", "--pack-destination", packDir], { cwd: repo, shell });
   const tarball = readdirSync(packDir).find((f) => f.endsWith(".tgz"));
   if (tarball === undefined) throw new Error("npm pack wrote no tarball");
@@ -74,7 +75,7 @@ describe.runIf(selected.length > 0)("matrix", () => {
     mkdirSync(logDir, { recursive: true });
     const log = join(logDir, `${combo.id}.log`);
     rmSync(log, { force: true });
-    temp = realpathSync(mkdtempSync(join(tmpdir(), "bonesmith-matrix-")));
+    temp = realpathSync.native(mkdtempSync(join(tmpdir(), "bonesmith-matrix-")));
     const project = join(temp, combo.id);
 
     // 1. Scaffold: the CLI installs, commits and verifies (build, lint, test) itself.
