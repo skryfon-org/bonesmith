@@ -6,6 +6,10 @@ Scaffold a ready-to-build React 19 repo, either a client-side app or a publishab
 npm create bonesmith@latest my-app
 ```
 
+![Creating a component library with Bonesmith: five questions, passing tests, and the generated .kiro files](https://raw.githubusercontent.com/skryfon-org/bonesmith/main/docs/demo.gif)
+
+_Install time cut._
+
 The CLI asks for the project type, toolchain, routing, state, UI library, styling and package manager. Then it:
 
 1. writes the project into `my-app/`,
