@@ -12,23 +12,29 @@ export interface RunOptions {
   capture: boolean;
 }
 
-/** Runs argv arrays without a shell. The only way the scaffolder starts processes. */
+/** Runs argv arrays, without a shell except for package managers on Windows. The only way the scaffolder starts processes. */
 export interface ProcessRunner {
   run(argv: readonly string[], opts: RunOptions): Promise<RunResult>;
 }
 
-const WINDOWS_SHIMS = ["npm", "npx", "pnpm", "yarn"];
-
-/** On Windows, package-manager binaries are `.cmd` shims that `shell: false` can't start directly. */
-export function resolveCommand(argv: readonly string[], platform: NodeJS.Platform = process.platform): [string, string[]] {
-  const [cmd = "", ...args] = argv;
-  return [platform === "win32" && WINDOWS_SHIMS.includes(cmd) ? `${cmd}.cmd` : cmd, args];
+/**
+ * On Windows, package managers are `.cmd` files, which Node only starts through a shell (`EINVAL` otherwise).
+ * Returns the line for cmd.exe, or undefined to spawn argv directly. Our package-manager arguments are
+ * constants from `pm.ts` and the templates and need no quoting; anything else is refused, not escaped.
+ */
+export function shellLine(argv: readonly string[], platform: NodeJS.Platform = process.platform): string | undefined {
+  if (platform !== "win32" || argv[0] === "git") return undefined;
+  const unsafe = argv.find((arg) => !/^[\w@+=:,./-]+$/.test(arg));
+  if (unsafe !== undefined) throw new Error(`Can't pass ${JSON.stringify(unsafe)} to cmd.exe safely.`);
+  return argv.join(" ");
 }
 
 export const spawnRunner: ProcessRunner = {
   run(argv, { cwd, capture }) {
     return new Promise((resolve) => {
-      const [cmd, args] = resolveCommand(argv);
+      const [cmd = "", ...args] = argv;
+      const line = shellLine(argv);
+      const stdio = capture ? "pipe" : "inherit";
       let stdout = "";
       let stderr = "";
       let settled = false;
@@ -37,7 +43,7 @@ export const spawnRunner: ProcessRunner = {
         settled = true;
         resolve(result);
       };
-      const child = spawn(cmd, args, { cwd, shell: false, stdio: capture ? "pipe" : "inherit" });
+      const child = line === undefined ? spawn(cmd, args, { cwd, shell: false, stdio }) : spawn(line, { cwd, shell: true, stdio });
       child.stdout?.on("data", (chunk: Buffer) => (stdout += chunk.toString()));
       child.stderr?.on("data", (chunk: Buffer) => (stderr += chunk.toString()));
       child.on("error", (err: NodeJS.ErrnoException) => {
