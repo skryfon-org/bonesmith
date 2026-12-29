@@ -75,7 +75,7 @@ describe("library combinations", () => {
     // No app shell, no routing/state
     for (const f of ["index.html", "src/main.tsx", "src/App.tsx", "src/router.tsx"]) expect(tree.has(f), f).toBe(false);
     expect([...tree.keys()].some((p) => p.startsWith("src/store"))).toBe(false);
-    for (const f of ["src/index.ts", "src/components/Button/Button.tsx", "src/components/Button/Button.test.tsx", "src/components/Button/Button.stories.tsx", ".storybook/main.ts", ".storybook/preview.tsx", ".storybook/vitest.setup.ts"]) {
+    for (const f of ["src/index.ts", "src/components/Button/Button.tsx", "src/components/Button/Button.test.tsx", "src/components/Button/Button.stories.tsx", ".storybook/main.ts", ".storybook/preview.tsx"]) {
       expect(tree.has(f), f).toBe(true);
     }
 

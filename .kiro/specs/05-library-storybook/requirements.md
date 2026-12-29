@@ -37,8 +37,8 @@ Adds the `type/library` layer, the `addons/storybook` layer, and library-mode va
 ## Requirement 4: `addons/storybook` layer
 
 #### Acceptance criteria
-1. THE layer SHALL pin the versions from Req 1.2 and provide `.storybook/main.ts` (framework `@storybook/react-vite`, addons `@storybook/addon-vitest` and `@storybook/addon-mcp`), `.storybook/preview.tsx` (anchors `storybook-imports`, `storybook-decorators`), `.storybook/vitest.setup.ts`, and `Button.stories.tsx` with a `play` function.
-2. THE Vitest config SHALL get a `storybook` browser project (`storybookTest({ configDir: ".storybook" })`, Playwright Chromium, `setupFiles: [".storybook/vitest.setup.ts"]`) patched into `vite-test-projects` next to the `unit` project, with `toolchain` variants only if the spike shows the import paths differ.
+1. THE layer SHALL pin the versions from Req 1.2 and provide `.storybook/main.ts` (framework `@storybook/react-vite`, addons `@storybook/addon-vitest` and `@storybook/addon-mcp`), `.storybook/preview.tsx` (anchors `storybook-imports`, `storybook-decorators`), and `Button.stories.tsx` with a `play` function.
+2. THE Vitest config SHALL get a `storybook` browser project (`storybookTest({ configDir: ".storybook" })`, Playwright Chromium) patched into `vite-test-projects` next to the `unit` project, with `toolchain` variants only if the spike shows the import paths differ.
 3. THE `test` script SHALL run both projects once, using the toolchain's one-shot test command (04 design §2).
 4. THE layer SHALL add scripts `storybook` and `build-storybook`, and `postInstall: [["playwright", "install", "chromium"], ["storybook", "build", "--output-dir", "node_modules/.cache/storybook-static"]]`. The `storybook build` run makes Storybook write `.storybook/storybook.lock`, which it asks to have committed, before the initial commit.
 5. THE layer SHALL declare MCP server `storybook`: `{ url: "http://localhost:6006/mcp", provider: "@storybook/addon-mcp", script: "storybook" }`.

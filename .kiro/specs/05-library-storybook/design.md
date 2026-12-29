@@ -52,7 +52,6 @@ addons/storybook/
   layer.json
   files/.storybook/main.ts
   files/.storybook/preview.tsx        # anchors storybook-imports, storybook-decorators
-  files/.storybook/vitest.setup.ts    # setProjectAnnotations([preview])
   files/src/components/Button/Button.stories.tsx   # play: click via getByRole
   kiro/steering/storybook.md
   kiro/agents/storybook-expert.json

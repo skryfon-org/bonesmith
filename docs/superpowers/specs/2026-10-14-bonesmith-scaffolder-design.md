@@ -108,7 +108,7 @@ Render order: base → type → toolchain → addons → routing → state → s
 Generated output for `type: library`:
 - `package.json`: `type: module`; `exports` with `.` (`types` + `import`) and, when the styling layer emits CSS, `./styles.css`; `files: ["dist"]`; `sideEffects: ["**/*.css"]`; `peerDependencies`. Scripts `build`, `test`, `lint`, `storybook`, `build-storybook`.
 - `src/index.ts` (the public API); `src/components/Button/{Button.tsx, Button.stories.tsx, Button.test.tsx}`. The Button is accessible and its tests query by role or label.
-- `.storybook/{main.ts, preview.tsx, vitest.setup.ts}`.
+- `.storybook/{main.ts, preview.tsx}` (`addon-vitest` applies the preview to story tests itself since Storybook 10.3).
 - A Vitest `storybook` browser project (`@storybook/addon-vitest`, `@vitest/browser-playwright`, Chromium) next to the unit project, so stories run as tests in the normal `test` script.
 - No `index.html`, router or store.
 
