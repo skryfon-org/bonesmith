@@ -29,6 +29,10 @@ env:
   # Playwright version pinned by templates/addons/storybook/layer.json.
   PLAYWRIGHT_VERSION: "1.66.1"
 
+defaults:
+  run:
+    shell: bash # windows-latest defaults to PowerShell
+
 jobs:
   list:
     name: List combinations
@@ -49,15 +53,20 @@ jobs:
             const filter = (process.env.FILTER ?? "").split(",").map((s) => s.trim()).filter(Boolean);
             const picked = combos.filter((c) => filter.length === 0 || filter.includes(c.id));
             if (picked.length === 0) throw new Error(`no combos match ${process.env.FILTER}`);
-            const rows = picked.map((c) => ({ id: c.id, pm: c.pm, type: c.selections.type }));
+            // One combination per package manager also runs on Windows.
+            const onWindows = ["lib-vp-tailwind", "app-vp-shadcn", "app-vp-mantine", "app-vite-tailwind"];
+            const rows = picked.flatMap((c) => {
+              const row = { id: c.id, pm: c.pm, type: c.selections.type };
+              return [{ ...row, os: "ubuntu-latest" }, ...(onWindows.includes(c.id) ? [{ ...row, os: "windows-latest" }] : [])];
+            });
             console.log(`combos=${JSON.stringify(rows)}`);
           ' >> "$GITHUB_OUTPUT"
           cat "$GITHUB_OUTPUT"
 
   combo:
-    name: ${{ matrix.combo.id }} (${{ matrix.combo.pm }})
+    name: ${{ matrix.combo.id }} (${{ matrix.combo.pm }}${{ matrix.combo.os == 'windows-latest' && ', Windows' || '' }})
     needs: list
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.combo.os }}
     timeout-minutes: 30
     strategy:
       fail-fast: false
@@ -110,7 +119,7 @@ jobs:
           path: ~/.cache/ms-playwright
           key: playwright-${{ env.PLAYWRIGHT_VERSION }}
       - name: Playwright system dependencies
-        if: matrix.combo.type == 'library'
+        if: matrix.combo.type == 'library' && runner.os == 'Linux'
         run: npx --yes "playwright@${PLAYWRIGHT_VERSION}" install-deps chromium
 
       - run: git config --global user.email "ci@bonesmith.invalid" && git config --global user.name "bonesmith CI"
@@ -119,12 +128,14 @@ jobs:
       - name: Matrix
         env:
           MATRIX_COMBO: ${{ matrix.combo.id }}
-        run: npm run test:matrix
+          VITEST_MATRIX: "1"
+        # Not `npm run test:matrix`: its inline variable doesn't work in cmd.exe.
+        run: npx vitest run --project matrix
 
       - name: Upload log
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: matrix-log-${{ matrix.combo.id }}
+          name: matrix-log-${{ matrix.combo.id }}-${{ runner.os }}
           path: matrix-logs/
           retention-days: 14
